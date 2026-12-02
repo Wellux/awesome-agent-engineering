@@ -220,6 +220,7 @@ Agents that work alone, in teams or in simulated towns.
 - **[JARVIS](https://github.com/microsoft/JARVIS)** `★ 25.7k` · System that connects LLMs with models from the ML community to solve tasks.
 - **[owl](https://github.com/camel-ai/owl)** `★ 20.2k` · Multi-agent assistant that automates real-world tasks, from CAMEL-AI.
 - **[SuperAGI](https://github.com/TransformerOptimus/SuperAGI)** `★ 17.7k` · Open-source framework for building, managing and running autonomous AI agents.
+- **[Orkas](https://github.com/Orkas-AI/Orkas)** · Local-first desktop app that coordinates specialist agents to turn project goals into reviewable deliverables.
 - **[ii-agent](https://github.com/Intelligent-Internet/ii-agent)** `★ 3.4k` · Open-source framework for building and deploying general agents that plan, browse and code.
 - **[AGiXT](https://github.com/Josh-XT/AGiXT)** `★ 3.2k` · AI agent automation platform that orchestrates instructions and complex task execution.
 - **[AutoGPT-Next-Web](https://github.com/ElricLiu/AutoGPT-Next-Web)** `★ 3k` · Browser app to assemble, configure and deploy your own autonomous AI agents.
