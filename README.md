@@ -106,18 +106,20 @@ No time for 420 repos? Start with these 4, one per role. Add the rest when you f
 
 ## Contents
 
-- [Agent frameworks and SDKs](#agent-frameworks-and-sdks) · 72<br><sub>[General frameworks](#general-frameworks) · [TypeScript, Rust and Swift frameworks](#typescript-rust-and-swift-frameworks) · [Vendor SDKs, cookbooks and starters](#vendor-sdks-cookbooks-and-starters) · [Harnesses and agent runtimes](#harnesses-and-agent-runtimes)</sub>
-- [Autonomous and multi-agent](#autonomous-and-multi-agent) · 49<br><sub>[General autonomous agents](#general-autonomous-agents) · [Multi-agent systems](#multi-agent-systems) · [Simulations and agent societies](#simulations-and-agent-societies)</sub>
-- [Self-improving and reasoning](#self-improving-and-reasoning) · 29<br><sub>[Self-improving agents](#self-improving-agents) · [Reasoning patterns and recursive LMs](#reasoning-patterns-and-recursive-lms)</sub>
-- [Agent UI, outputs and prompts](#agent-ui-outputs-and-prompts) · 22<br><sub>[Agent UI kits and generative UI](#agent-ui-kits-and-generative-ui) · [Structured output and function calling](#structured-output-and-function-calling) · [Prompt programming and optimization](#prompt-programming-and-optimization)</sub>
-- [Workflow automation](#workflow-automation) · 27<br><sub>[Automation platforms](#automation-platforms) · [Visual agent builders](#visual-agent-builders)</sub>
-- [Voice and realtime agents](#voice-and-realtime-agents) · 29<br><sub>[Voice agent frameworks](#voice-agent-frameworks) · [Realtime and phone agents](#realtime-and-phone-agents)</sub>
-- [Sandboxes, guardrails and evals](#sandboxes-guardrails-and-evals) · 117<br><sub>[Sandboxes and isolation](#sandboxes-and-isolation) · [Guardrails, approvals and secrets](#guardrails-approvals-and-secrets) · [Evals and benchmarks](#evals-and-benchmarks) · [Tracing and observability](#tracing-and-observability)</sub>
-- [Learn agent engineering](#learn-agent-engineering) · 75<br><sub>[Agent courses and tutorials](#agent-courses-and-tutorials) · [Patterns and handbooks](#patterns-and-handbooks) · [Roadmaps and interviews](#roadmaps-and-interviews) · [AI landscape lists](#ai-landscape-lists)</sub>
+- [Agent frameworks and SDKs](#agent-frameworks-and-sdks) · 72 · AI OS 3/5<br><sub>[General frameworks](#general-frameworks) · [TypeScript, Rust and Swift frameworks](#typescript-rust-and-swift-frameworks) · [Vendor SDKs, cookbooks and starters](#vendor-sdks-cookbooks-and-starters) · [Harnesses and agent runtimes](#harnesses-and-agent-runtimes)</sub>
+- [Autonomous and multi-agent](#autonomous-and-multi-agent) · 49 · AI OS 3/5<br><sub>[General autonomous agents](#general-autonomous-agents) · [Multi-agent systems](#multi-agent-systems) · [Simulations and agent societies](#simulations-and-agent-societies)</sub>
+- [Self-improving and reasoning](#self-improving-and-reasoning) · 29 · AI OS 4/5<br><sub>[Self-improving agents](#self-improving-agents) · [Reasoning patterns and recursive LMs](#reasoning-patterns-and-recursive-lms)</sub>
+- [Agent UI, outputs and prompts](#agent-ui-outputs-and-prompts) · 22 · AI OS 3/5<br><sub>[Agent UI kits and generative UI](#agent-ui-kits-and-generative-ui) · [Structured output and function calling](#structured-output-and-function-calling) · [Prompt programming and optimization](#prompt-programming-and-optimization)</sub>
+- [Workflow automation](#workflow-automation) · 27 · AI OS 4/5<br><sub>[Automation platforms](#automation-platforms) · [Visual agent builders](#visual-agent-builders)</sub>
+- [Voice and realtime agents](#voice-and-realtime-agents) · 29 · AI OS 4/5<br><sub>[Voice agent frameworks](#voice-agent-frameworks) · [Realtime and phone agents](#realtime-and-phone-agents)</sub>
+- [Sandboxes, guardrails and evals](#sandboxes-guardrails-and-evals) · 117 · AI OS 5/5<br><sub>[Sandboxes and isolation](#sandboxes-and-isolation) · [Guardrails, approvals and secrets](#guardrails-approvals-and-secrets) · [Evals and benchmarks](#evals-and-benchmarks) · [Tracing and observability](#tracing-and-observability)</sub>
+- [Learn agent engineering](#learn-agent-engineering) · 75 · AI OS 3/5<br><sub>[Agent courses and tutorials](#agent-courses-and-tutorials) · [Patterns and handbooks](#patterns-and-handbooks) · [Roadmaps and interviews](#roadmaps-and-interviews) · [AI landscape lists](#ai-landscape-lists)</sub>
 
 ## Agent frameworks and SDKs
 
 The agent loop, already written and tested.
+
+**AI OS Rating 3/5 · Useful.** myOS builds on harnesses, not on a framework.
 
 ### General frameworks
 
@@ -209,6 +211,8 @@ The agent loop, already written and tested.
 
 Agents that work alone, in teams or in simulated towns.
 
+**AI OS Rating 3/5 · Useful.** Multi-agent ideas, used carefully and with approvals.
+
 ### General autonomous agents
 
 - **[deer-flow](https://github.com/bytedance/deer-flow)** `★ 85.4k` · **Top pick.** Long-horizon agent harness that researches, codes and creates, with sandboxes and memory.
@@ -273,6 +277,8 @@ Agents that work alone, in teams or in simulated towns.
 
 Agents that rewrite their own playbook.
 
+**AI OS Rating 4/5 · Strong.** The night shift lets agents improve their own playbook.
+
 ### Self-improving agents
 
 - **[harness2](https://github.com/google-research/harness2)** `★ 24.1k` · **Top pick.** Framework that recursively refines an agent harness per task and across tasks.
@@ -314,6 +320,8 @@ Agents that rewrite their own playbook.
 
 Front ends for agents, typed outputs and prompts you can optimize.
 
+**AI OS Rating 3/5 · Useful.** Typed outputs and agent UIs help the cockpit.
+
 ### Agent UI kits and generative UI
 
 - **[CopilotKit](https://github.com/CopilotKit/CopilotKit)** `★ 38.7k` · **Top pick.** Frontend stack for agents and generative UI in React, Angular and mobile, from the makers of AG-UI.
@@ -350,6 +358,8 @@ Front ends for agents, typed outputs and prompts you can optimize.
 ## Workflow automation
 
 Deterministic workflows for the routine, agents for the thinking.
+
+**AI OS Rating 4/5 · Strong.** n8n-style pipes for the routine.
 
 ### Automation platforms
 
@@ -389,6 +399,8 @@ Deterministic workflows for the routine, agents for the thinking.
 ## Voice and realtime agents
 
 Agents that listen, speak and interrupt like people.
+
+**AI OS Rating 4/5 · Strong.** Voice notes and calls are how the user talks to Hermes.
 
 ### Voice agent frameworks
 
@@ -430,6 +442,8 @@ Agents that listen, speak and interrupt like people.
 ## Sandboxes, guardrails and evals
 
 Autonomy needs a kill switch, a sandbox and a scoreboard.
+
+**AI OS Rating 5/5 · Core.** Kill switch, sandbox and evals come before autonomy.
 
 ### Sandboxes and isolation
 
@@ -566,6 +580,8 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 
 Courses, patterns and maps of the field.
 
+**AI OS Rating 3/5 · Useful.** Courses and maps of the field.
+
 ### Agent courses and tutorials
 
 - **[ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)** `★ 79.8k` · **Top pick.** 18-lesson course on getting started with building AI agents.
@@ -679,6 +695,7 @@ Every list comes from the same 7,226 starred repos, sorted by the job they do. E
 2. Public on GitHub and mostly open source; check each license before you build on it.
 3. One home per repo: the job it does best decides the section.
 4. Inside a section: top picks first, then by stars.
+5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
 Star counts as of 2026-11-16. 15 archived repos are left out.
 
