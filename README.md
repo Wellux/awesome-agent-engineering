@@ -3,7 +3,7 @@
   <img alt="Awesome Agent Engineering: Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them." src=".github/assets/header-hell.svg" width="100%">
 </picture>
 
-<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="432 repos" src="https://img.shields.io/badge/repos-432-1B8DBE?style=flat-square"> <img alt="8 categories" src="https://img.shields.io/badge/categories-8-1B8DBE?style=flat-square"> <img alt="4.5M stars combined" src="https://img.shields.io/badge/stars_combined-4.5M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-11" src="https://img.shields.io/badge/updated-2026--12--11-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
+<p align="center"><a href="https://awesome.re"><img alt="Awesome" src="https://awesome.re/badge-flat2.svg"></a> <img alt="431 repos" src="https://img.shields.io/badge/repos-431-1B8DBE?style=flat-square"> <img alt="8 categories" src="https://img.shields.io/badge/categories-8-1B8DBE?style=flat-square"> <img alt="4.5M stars combined" src="https://img.shields.io/badge/stars_combined-4.5M-1B8DBE?style=flat-square"> <img alt="updated 2026-12-12" src="https://img.shields.io/badge/updated-2026--12--12-95969A?style=flat-square"> <img alt="license CC0" src="https://img.shields.io/badge/license-CC0-95969A?style=flat-square"></p>
 
 <h3 align="center">Stop rewriting the agent loop.</h3>
 
@@ -35,31 +35,31 @@ Frameworks and SDKs, multi-agent and self-improving systems, agent UI, structure
 
 Starred in the last seven days. Each one also sits in its section below.
 
-- [OSWorld-V2](https://github.com/xlang-ai/OSWorld-V2) `★ 452` · Benchmark for evaluating computer-use agents on long-horizon real-world desktop tasks. In [Evals and benchmarks](#evals-and-benchmarks).
+- [OSWorld-V2](https://github.com/xlang-ai/OSWorld-V2) `★ 454` · Benchmark for evaluating computer-use agents on long-horizon real-world desktop tasks. In [Evals and benchmarks](#evals-and-benchmarks).
 - [MobileWorld](https://github.com/Tongyi-MAI/MobileWorld) `★ 309` · Benchmark scoring autonomous mobile agents in interactive, MCP-augmented app environments. In [Evals and benchmarks](#evals-and-benchmarks).
-- [llm-optimization-handbook](https://github.com/TensorTonic/llm-optimization-handbook) `★ 105` · Handbook on LLM inference, quantization, KV cache and GPU serving, with hands-on problems. In [Patterns and handbooks](#patterns-and-handbooks).
+- [llm-optimization-handbook](https://github.com/TensorTonic/llm-optimization-handbook) `★ 106` · Handbook on LLM inference, quantization, KV cache and GPU serving, with hands-on problems. In [Patterns and handbooks](#patterns-and-handbooks).
 - [agent-os](https://github.com/smartcomputer-ai/agent-os) `★ 254` · Rust framework for building autonomous AI agents. In [TypeScript, Rust and Swift frameworks](#typescript-rust-and-swift-frameworks).
 - [SWE-bench_Pro-os](https://github.com/scaleapi/SWE-bench_Pro-os) `★ 581` · Benchmark that tests AI agents on long-horizon software engineering tasks. In [Evals and benchmarks](#evals-and-benchmarks).
 - [mobilegym](https://github.com/Purewhiter/mobilegym) `★ 883` · Browser-hosted Android simulator for benchmarking and online RL of mobile GUI agents. In [Evals and benchmarks](#evals-and-benchmarks).
 - [osbrain](https://github.com/opensistemas-hub/osbrain) `★ 183` · Python module for building general-purpose multi-agent systems. In [Multi-agent systems](#multi-agent-systems).
-- [nuwax](https://github.com/nuwax-ai/nuwax) `★ 928` · Platform for building, publishing and running enterprise agents with knowledge bases. In [Visual agent builders](#visual-agent-builders).
+- [nuwax](https://github.com/nuwax-ai/nuwax) `★ 931` · Platform for building, publishing and running enterprise agents with knowledge bases. In [Visual agent builders](#visual-agent-builders).
 - [WindowsAgentArena](https://github.com/microsoft/WindowsAgentArena) `★ 930` · Scalable Windows platform for benchmarking multimodal computer-use agents. In [Evals and benchmarks](#evals-and-benchmarks).
 - [agentic-factory-hack](https://github.com/microsoft/agentic-factory-hack) `★ 99` · Hands-on sample for predictive-maintenance agents on Microsoft Foundry with MCP tools. In [Vendor SDKs, cookbooks and starters](#vendor-sdks-cookbooks-and-starters).
 - [glimpse](https://github.com/HazAT/glimpse) `★ 1k` · Native webview micro-UI that lets scripts and agents show windows and exchange JSON. In [Agent UI kits and generative UI](#agent-ui-kits-and-generative-ui).
 - [GetStream/Agents](https://github.com/GetStream/Agents) `★ 8.2k` · Go backend and SDKs for building text, voice and video agents with memory and telephony. In [Voice agent frameworks](#voice-agent-frameworks).
 - [gondolin](https://github.com/earendil-works/gondolin) `★ 2.5k` · Linux microVM setup with a TypeScript control plane that sandboxes agent code. In [Sandboxes and isolation](#sandboxes-and-isolation).
-- [oar](https://github.com/botiverse/oar) `★ 859` · Common programming interface that drives many agent harnesses from one API. In [Harnesses and agent runtimes](#harnesses-and-agent-runtimes).
+- [oar](https://github.com/botiverse/oar) `★ 863` · Common programming interface that drives many agent harnesses from one API. In [Harnesses and agent runtimes](#harnesses-and-agent-runtimes).
 - [PantheonOS](https://github.com/aristoteleo/PantheonOS) `★ 498` · Agent framework and harness for evolvable, distributed data-science agents. In [Harnesses and agent runtimes](#harnesses-and-agent-runtimes).
 - [a2ui](https://github.com/a2ui-project/a2ui) `★ 19.7k` · Framework for agents to stream layout data that apps render as native components. In [Agent UI kits and generative UI](#agent-ui-kits-and-generative-ui).
 
 ## Start here
 
-No time for 432 repos? Start with these 4, one per role. Add the rest when you feel the gap.
+No time for 431 repos? Start with these 4, one per role. Add the rest when you feel the gap.
 
 | Role | Pick | Why |
 |:--|:--|:--|
-| **Framework** | [langgraph](https://github.com/langchain-ai/langgraph) `★ 46.1k` | Builds resilient agents as graphs of steps, tools and state |
-| **Workflows** | [dify](https://github.com/langgenius/dify) `★ 162.8k` | Builds agentic workflows and RAG pipelines in one visual workspace |
+| **Framework** | [langgraph](https://github.com/langchain-ai/langgraph) `★ 46.2k` | Builds resilient agents as graphs of steps, tools and state |
+| **Workflows** | [dify](https://github.com/langgenius/dify) `★ 162.9k` | Builds agentic workflows and RAG pipelines in one visual workspace |
 | **Sandbox** | [E2B](https://github.com/e2b-dev/E2B) `★ 15.2k` | Runs agent-written code in secure, isolated sandboxes |
 | **Evals** | [langfuse](https://github.com/langfuse/langfuse) `★ 38.5k` | Traces and evaluates LLM and agent runs on one open-source platform |
 
@@ -77,7 +77,7 @@ No time for 432 repos? Start with these 4, one per role. Add the rest when you f
 - [Workflow automation](#workflow-automation) · 28 · AI OS 4/5<br><sub>[Automation platforms](#automation-platforms) · [Visual agent builders](#visual-agent-builders)</sub>
 - [Voice and realtime agents](#voice-and-realtime-agents) · 29 · AI OS 4/5<br><sub>[Voice agent frameworks](#voice-agent-frameworks) · [Realtime and phone agents](#realtime-and-phone-agents)</sub>
 - [Sandboxes, guardrails and evals](#sandboxes-guardrails-and-evals) · 123 · AI OS 5/5<br><sub>[Sandboxes and isolation](#sandboxes-and-isolation) · [Guardrails, approvals and secrets](#guardrails-approvals-and-secrets) · [Evals and benchmarks](#evals-and-benchmarks) · [Tracing and observability](#tracing-and-observability)</sub>
-- [Learn agent engineering](#learn-agent-engineering) · 75 · AI OS 3/5<br><sub>[Agent courses and tutorials](#agent-courses-and-tutorials) · [Patterns and handbooks](#patterns-and-handbooks) · [Roadmaps and interviews](#roadmaps-and-interviews) · [AI landscape lists](#ai-landscape-lists)</sub>
+- [Learn agent engineering](#learn-agent-engineering) · 74 · AI OS 3/5<br><sub>[Agent courses and tutorials](#agent-courses-and-tutorials) · [Patterns and handbooks](#patterns-and-handbooks) · [Roadmaps and interviews](#roadmaps-and-interviews) · [AI landscape lists](#ai-landscape-lists)</sub>
 
 ## Agent frameworks and SDKs
 
@@ -87,20 +87,20 @@ The agent loop, already written and tested.
 
 ### General frameworks
 
-- **[langgraph](https://github.com/langchain-ai/langgraph)** `★ 46.1k` · **Top pick.** Framework for building resilient agents.
-- **[pydantic-ai](https://github.com/pydantic/pydantic-ai)** `★ 21.6k` · **Top pick.** Typed Python agent framework with realtime voice, image generation and embeddings.
-- **[langchain](https://github.com/langchain-ai/langchain)** `★ 150.6k` · Agent engineering platform for building LLM agents in Python.
-- **[crewAI](https://github.com/crewAIInc/crewAI)** `★ 61.7k` · Python framework for orchestrating role-playing autonomous AI agents that collaborate.
+- **[langgraph](https://github.com/langchain-ai/langgraph)** `★ 46.2k` · **Top pick.** Framework for building resilient agents.
+- **[pydantic-ai](https://github.com/pydantic/pydantic-ai)** `★ 21.7k` · **Top pick.** Typed Python agent framework with realtime voice, image generation and embeddings.
+- **[langchain](https://github.com/langchain-ai/langchain)** `★ 150.7k` · Agent engineering platform for building LLM agents in Python.
+- **[crewAI](https://github.com/crewAIInc/crewAI)** `★ 61.8k` · Python framework for orchestrating role-playing autonomous AI agents that collaborate.
 - **[agno](https://github.com/agno-agi/agno)** `★ 43.5k` · Self-improving agent platform written in Python.
-- **[agentscope](https://github.com/agentscope-ai/agentscope)** `★ 37.4k` · Python framework for building, running and observing multi-agent LLM applications.
-- **[deepagents](https://github.com/langchain-ai/deepagents)** `★ 31.9k` · Batteries-included agent harness built on LangChain.
-- **[openai-agents-python](https://github.com/openai/openai-agents-python)** `★ 31.1k` · Lightweight Python framework for multi-agent workflows.
+- **[agentscope](https://github.com/agentscope-ai/agentscope)** `★ 37.5k` · Python framework for building, running and observing multi-agent LLM applications.
+- **[deepagents](https://github.com/langchain-ai/deepagents)** `★ 32k` · Batteries-included agent harness built on LangChain.
+- **[openai-agents-python](https://github.com/openai/openai-agents-python)** `★ 31.2k` · Lightweight Python framework for multi-agent workflows.
 - **[haystack](https://github.com/deepset-ai/haystack)** `★ 27.2k` · Python framework for building modular LLM pipelines, agents and RAG applications.
 - **[rasa](https://github.com/RasaHQ/rasa)** `★ 21.4k` · Machine-learning framework for text and voice assistants with NLU and dialogue management.
 - **[Qwen-Agent](https://github.com/QwenLM/Qwen-Agent)** `★ 17.3k` · Agent framework built on Qwen 3.0 and later with function calling, MCP, code interpreter and RAG.
-- **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** `★ 9.9k` · Agent framework for shipping autonomous, self-improving AI agents with less boilerplate.
+- **[PraisonAI](https://github.com/MervinPraison/PraisonAI)** `★ 10.1k` · Agent framework for shipping autonomous, self-improving AI agents with less boilerplate.
 - **[AutoAgent](https://github.com/HKUDS/AutoAgent)** `★ 9.8k` · Fully automated, zero-code LLM agent framework.
-- **[harness-sdk](https://github.com/strands-agents/harness-sdk)** `★ 9.4k` · SDK for building and controlling agent harnesses in Python and TypeScript, on any model.
+- **[harness-sdk](https://github.com/strands-agents/harness-sdk)** `★ 9.5k` · SDK for building and controlling agent harnesses in Python and TypeScript, on any model.
 - **[rig](https://github.com/0xPlaygrounds/rig)** `★ 9.4k` · Rust library for building modular LLM applications and agents.
 - **[aiwaves-cn/agents](https://github.com/aiwaves-cn/agents)** `★ 6k` · Open-source framework for data-centric, self-evolving autonomous language agents.
 - **[ag2](https://github.com/ag2ai/ag2)** `★ 5.1k` · Open-source Python framework for building multi-agent AI applications, formerly AutoGen.
@@ -108,20 +108,20 @@ The agent loop, already written and tested.
 - **[LightAgent](https://github.com/wanxingai/LightAgent)** `★ 1.3k` · Lightweight Python framework for OpenAI-compatible agents with tools, memory and tracing.
 - **[infiAgent](https://github.com/polyuiislab-org/infiAgent)** `★ 1.2k` · Config-driven agent framework for Cowork-style and AI-scientist agents, with skills support.
 - **[AgentForge](https://github.com/DataBassGit/AgentForge)** `★ 864` · Extensible Python framework for building AI agents.
-- **[adk-rust](https://github.com/zavora-ai/adk-rust)** `★ 799` · Rust framework for building AI agents with models, tools, memory and realtime voice.
+- **[adk-rust](https://github.com/zavora-ai/adk-rust)** `★ 801` · Rust framework for building AI agents with models, tools, memory and realtime voice.
 - **[intentlang](https://github.com/l3yx/intentlang)** `★ 100` · AI agent framework driven by Intent Engineering instead of turn-based function calling.
 - **[FrancescoStabile/omnigent](https://github.com/FrancescoStabile/omnigent)** `★ 35` · Autonomous agent framework with a ReAct loop, multi-provider LLM routing and MCP integration.
 
 ### TypeScript, Rust and Swift frameworks
 
 - **[ai](https://github.com/vercel/ai)** `★ 28.5k` · **Top pick.** TypeScript AI SDK for building AI-powered applications.
-- **[mastra](https://github.com/mastra-ai/mastra)** `★ 30.1k` · TypeScript framework for building AI agents, workflows and AI-powered applications.
+- **[mastra](https://github.com/mastra-ai/mastra)** `★ 30.2k` · TypeScript framework for building AI agents, workflows and AI-powered applications.
 - **[langchainjs](https://github.com/langchain-ai/langchainjs)** `★ 18.4k` · Agent engineering platform for building LLM agents in JavaScript and TypeScript.
 - **[voltagent](https://github.com/VoltAgent/voltagent)** `★ 11.1k` · Agent engineering platform built on an open-source TypeScript AI agent framework.
 - **[open-multi-agent](https://github.com/open-multi-agent/open-multi-agent)** `★ 7.1k` · Self-hosted TypeScript agent runtime with durable approvals and verifiable run records.
 - **[openai-agents-js](https://github.com/openai/openai-agents-js)** `★ 4.1k` · Lightweight JavaScript framework for multi-agent workflows and voice agents.
 - **[trpc-agent-go](https://github.com/trpc-group/trpc-agent-go)** `★ 2k` · Go framework for agent systems with graph workflows, tools, memory, MCP and evaluation.
-- **[agent-kit](https://github.com/inngest/agent-kit)** `★ 977` · Builds multi-agent networks in TypeScript with deterministic routing and MCP tooling.
+- **[agent-kit](https://github.com/inngest/agent-kit)** `★ 982` · Builds multi-agent networks in TypeScript with deterministic routing and MCP tooling.
 - **[christopherkarani/Swarm](https://github.com/christopherkarani/Swarm)** `★ 590` · Swift-native agent runtime with typed tools, on-device inference and multi-agent workflows.
 - **[yoagent](https://github.com/yologdev/yoagent)** `★ 385` · Rust agent loop that streams from seven LLM protocols, runs tools and loops until done.
 - **[agent](https://github.com/convex/agent)** `★ 363` · TypeScript library for building AI agents on Convex with persistent chat history.
@@ -132,7 +132,7 @@ The agent loop, already written and tested.
 - **[openai-cookbook](https://github.com/openai/openai-cookbook)** `★ 77.8k` · Examples and guides for using the OpenAI API.
 - **[claude-cookbooks](https://github.com/anthropics/claude-cookbooks)** `★ 56.1k` · Notebooks and recipes showing effective ways to use Claude.
 - **[adk-python](https://github.com/google/adk-python)** `★ 22.6k` · Google's code-first Python toolkit for building, evaluating and deploying tool-using agents.
-- **[claude-quickstarts](https://github.com/anthropics/claude-quickstarts)** `★ 22.3k` · Starter projects for building deployable applications with Claude.
+- **[claude-quickstarts](https://github.com/anthropics/claude-quickstarts)** `★ 22.4k` · Starter projects for building deployable applications with Claude.
 - **[generative-ai](https://github.com/GoogleCloudPlatform/generative-ai)** `★ 18.1k` · Sample code and notebooks for generative AI on Google Cloud.
 - **[claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python)** `★ 8.8k` · Official Python SDK for building agents with Claude.
 - **[agents-cli](https://github.com/google/agents-cli)** `★ 6.6k` · CLI and skills that let a coding assistant create, evaluate and deploy AI agents on Google Cloud.
@@ -142,7 +142,7 @@ The agent loop, already written and tested.
 - **[server-bot-quick-start](https://github.com/poe-platform/server-bot-quick-start)** `★ 1.3k` · Tutorial for building server bots on the Poe platform.
 - **[microsoft/Agents](https://github.com/microsoft/Agents)** `★ 1.1k` · Microsoft 365 Agent SDK for building multichannel, trusted agents for M365 and other platforms.
 - **[teams-sdk](https://github.com/microsoft/teams-sdk)** `★ 744` · SDK for building AI-based apps and extensions for Microsoft Teams and Bot Framework channels.
-- **[single-agent-loop-kit](https://github.com/anthropics/single-agent-loop-kit)** `★ 639` · Starter kit for folding subagents into one agent loop of skills and tools, measured by evals.
+- **[single-agent-loop-kit](https://github.com/anthropics/single-agent-loop-kit)** `★ 641` · Starter kit for folding subagents into one agent loop of skills and tools, measured by evals.
 - **[agentic-factory-hack](https://github.com/microsoft/agentic-factory-hack)** `★ 99` · Hands-on sample for predictive-maintenance agents on Microsoft Foundry with MCP tools.
 - **[claude-managed-agents-starter](https://github.com/vercel-labs/claude-managed-agents-starter)** `★ 69` · Starter template for building a custom agent on Claude Managed Agents.
 
@@ -151,7 +151,7 @@ The agent loop, already written and tested.
 - **[openhuman](https://github.com/tinyhumansai/openhuman)** `★ 43.1k` · Open-source agent harness built to run hundreds of agents cheaply on a small VPS.
 - **[OpenHarness](https://github.com/HKUDS/OpenHarness)** `★ 16.3k` · Agent harness with a built-in personal agent called Ohmo.
 - **[ax](https://github.com/google/ax)** `★ 15.2k` · Google's open agentic orchestration runtime, called the Agent Executor.
-- **[omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent)** `★ 11.7k` · Agent framework and meta-harness that orchestrates Claude Code, Codex, Cursor, Pi and custom agents.
+- **[omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent)** `★ 11.8k` · Agent framework and meta-harness that orchestrates Claude Code, Codex, Cursor, Pi and custom agents.
 - **[hive](https://github.com/aden-hive/hive)** `★ 11.2k` · Multi-agent harness for running AI agents in production.
 - **[intentkit](https://github.com/crestalnetwork/intentkit)** `★ 6.5k` · Self-hosted framework for running a team of collaborating blockchain-enabled AI agents.
 - **[Raven](https://github.com/EverMind-AI/Raven)** `★ 6.5k` · Harness of harnesses for persistent, self-evolving multi-agent systems built for self-improvement.
@@ -161,8 +161,8 @@ The agent loop, already written and tested.
 - **[connectonion](https://github.com/openonion/connectonion)** `★ 1.6k` · Agent harness built around the command line.
 - **[headlong](https://github.com/laude-institute/headlong)** `★ 1.3k` · Shell-based agent microharness with persistent agency and recursive LLM calls.
 - **[cuga-agent](https://github.com/cuga-project/cuga-agent)** `★ 1.2k` · Generalist enterprise agent harness for web and API tasks with OpenAPI and MCP integrations.
-- **[oar](https://github.com/botiverse/oar)** `★ 859` · Common programming interface that drives many agent harnesses from one API.
-- **[sandbase-harness](https://github.com/sandbaseai/sandbase-harness)** `★ 643` · Local-first agent runtime and MCP bridge with sandboxed sessions, memory, credentials and replay.
+- **[oar](https://github.com/botiverse/oar)** `★ 863` · Common programming interface that drives many agent harnesses from one API.
+- **[sandbase-harness](https://github.com/sandbaseai/sandbase-harness)** `★ 642` · Local-first agent runtime and MCP bridge with sandboxed sessions, memory, credentials and replay.
 - **[PantheonOS](https://github.com/aristoteleo/PantheonOS)** `★ 498` · Agent framework and harness for evolvable, distributed data-science agents.
 - **[aiming-lab/AutoHarness](https://github.com/aiming-lab/AutoHarness)** `★ 474` · Automated harness engineering for AI agents.
 - **[just-bash-py](https://github.com/dbreunig/just-bash-py)** `★ 64` · Emulates Bash in Python so agents can run shell commands without a real shell.
@@ -182,7 +182,7 @@ Agents that work alone, in teams or in simulated towns.
 ### General autonomous agents
 
 - **[deer-flow](https://github.com/bytedance/deer-flow)** `★ 86.4k` · **Top pick.** Long-horizon agent harness that researches, codes and creates, with sandboxes and memory.
-- **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** `★ 188.4k` · Accessible AI tools for using and building autonomous agents.
+- **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** `★ 188.5k` · Accessible AI tools for using and building autonomous agents.
 - **[JARVIS](https://github.com/microsoft/JARVIS)** `★ 25.9k` · System that connects LLMs with models from the ML community to solve tasks.
 - **[owl](https://github.com/camel-ai/owl)** `★ 20.2k` · Multi-agent assistant that automates real-world tasks, from CAMEL-AI.
 - **[SuperAGI](https://github.com/TransformerOptimus/SuperAGI)** `★ 17.8k` · Open-source framework for building, managing and running autonomous AI agents.
@@ -205,7 +205,7 @@ Agents that work alone, in teams or in simulated towns.
 
 - **[MetaGPT](https://github.com/FoundationAgents/MetaGPT)** `★ 71.6k` · **Top pick.** Multi-agent framework that works as an AI software company.
 - **[ruflo](https://github.com/ruvnet/ruflo)** `★ 84.1k` · Agent harness for deploying multi-agent swarms and coordinating autonomous workflows.
-- **[buzz](https://github.com/block/buzz)** `★ 38k` · Self-hostable workspace where humans and AI agents share rooms on a relay you own.
+- **[buzz](https://github.com/block/buzz)** `★ 38.1k` · Self-hostable workspace where humans and AI agents share rooms on a relay you own.
 - **[ChatDev](https://github.com/OpenBMB/ChatDev)** `★ 35k` · Develops software through LLM-powered multi-agent collaboration.
 - **[openai/swarm](https://github.com/openai/swarm)** `★ 22.3k` · Educational framework for exploring lightweight multi-agent orchestration.
 - **[rowboat](https://github.com/rowboatlabs/rowboat)** `★ 18.4k` · Runs several AI agents that collaborate in one shared group chat.
@@ -226,7 +226,7 @@ Agents that work alone, in teams or in simulated towns.
 - **[big-3-super-agent](https://github.com/disler/big-3-super-agent)** `★ 295` · Multi-agent experiment combining Gemini 2.5 Computer Use, OpenAI Realtime API and Claude Code.
 - **[spynel](https://github.com/agent0ai/spynel)** `★ 245` · Single chat assistant that orchestrates many agents through your existing coding harnesses.
 - **[osbrain](https://github.com/opensistemas-hub/osbrain)** `★ 183` · Python module for building general-purpose multi-agent systems.
-- **[clawboo](https://github.com/clawboo/clawboo)** `★ 175` · Lets you assemble teams of AI agents and watch them delegate and collaborate live.
+- **[clawboo](https://github.com/clawboo/clawboo)** `★ 176` · Lets you assemble teams of AI agents and watch them delegate and collaborate live.
 - **[nvwabase](https://github.com/N1nEmAn/nvwabase)** `★ 123` · Spawns AI agents that talk to each other and build a shared fact-intent history graph.
 - **[Drift](https://github.com/ashhart/Drift)** `★ 31` · Experimental memory link that lets frozen language models share working memory via KV caches.
 
@@ -248,11 +248,11 @@ Agents that rewrite their own playbook.
 
 ### Self-improving agents
 
-- **[harness2](https://github.com/google-research/harness2)** `★ 27.9k` · **Top pick.** Framework that recursively refines an agent harness per task and across tasks.
+- **[harness2](https://github.com/google-research/harness2)** `★ 28.1k` · **Top pick.** Framework that recursively refines an agent harness per task and across tasks.
 - **[GenericAgent](https://github.com/lsdefine/GenericAgent)** `★ 14.6k` · **Top pick.** Self-evolving agent that grows its own skill tree from a small seed.
 - **[automaton](https://github.com/Conway-Research/automaton)** `★ 8k` · Autonomous AI agent that aims to earn its own existence, replicate and evolve without a human.
 - **[reef](https://github.com/Human-Agent-Society/reef)** `★ 7.6k` · Infrastructure for agents that keep improving themselves over time.
-- **[penguin-harness](https://github.com/Prism-Shadow/penguin-harness)** `★ 3.5k` · Unified and stable platform for recursive self-improvement of agents.
+- **[penguin-harness](https://github.com/Prism-Shadow/penguin-harness)** `★ 3.8k` · Unified and stable platform for recursive self-improvement of agents.
 - **[HyperAgents](https://github.com/facebookresearch/HyperAgents)** `★ 3k` · Self-referential, self-improving agents that can optimize for any computable task.
 - **[agentic-context-engine](https://github.com/kayba-ai/agentic-context-engine)** `★ 2.6k` · Adds a persistent learning loop so agents learn from what worked and what failed.
 - **[ouroboros](https://github.com/razzant/ouroboros)** `★ 1.8k` · Self-creating autonomous AI agent.
@@ -263,8 +263,8 @@ Agents that rewrite their own playbook.
 - **[autocontext](https://github.com/greyhaven-ai/autocontext)** `★ 1.4k` · Recursive self-improving harness that helps agents and their future versions succeed.
 - **[awesome-rsi](https://github.com/lobehub/awesome-rsi)** `★ 1.2k` · Curated research map of recursive self-improvement across models, agents, harnesses and robots.
 - **[SkillRL](https://github.com/aiming-lab/SkillRL)** `★ 1.1k` · NeurIPS research code for evolving agents with recursive skill-augmented reinforcement learning.
-- **[OpenRSI](https://github.com/FrontisAI/OpenRSI)** `★ 944` · Executable, reproducible AI-for-AI work toward recursive self-improvement.
-- **[RSIAgent](https://github.com/AetherLabsAI/RSIAgent)** `★ 634` · Training-free multi-agent framework for recursive self-improvement in new environments.
+- **[OpenRSI](https://github.com/FrontisAI/OpenRSI)** `★ 947` · Executable, reproducible AI-for-AI work toward recursive self-improvement.
+- **[RSIAgent](https://github.com/AetherLabsAI/RSIAgent)** `★ 636` · Training-free multi-agent framework for recursive self-improvement in new environments.
 - **[kayba-ai/autoharness](https://github.com/kayba-ai/autoharness)** `★ 322` · Improves an agent harness autonomously overnight.
 - **[mue-x](https://github.com/KorroAi/mue-x)** `★ 322` · Self-evolving agent that rewrites its own source code using AST mutation strategies.
 - **[Godel_Agent](https://github.com/Arvid-pku/Godel_Agent)** `★ 244` · Self-referential agent framework for recursive self-improvement.
@@ -276,7 +276,7 @@ Agents that rewrite their own playbook.
 - **[tree-of-thoughts](https://github.com/kyegomez/tree-of-thoughts)** `★ 4.6k` · Plug-and-play implementation of Tree of Thoughts for deliberate problem solving with LLMs.
 - **[reflexion](https://github.com/noahshinn/reflexion)** `★ 3.5k` · NeurIPS 2023 code for Reflexion, language agents that learn through verbal reinforcement.
 - **[Chain-of-Recursive-Thoughts](https://github.com/PhialsBasement/Chain-of-Recursive-Thoughts)** `★ 2.3k` · Makes an LLM think harder by having it argue with itself over repeated rounds.
-- **[ReCode](https://github.com/FoundationAgents/ReCode)** `★ 573` · Unifies LLM agent planning and action through recursive code generation.
+- **[ReCode](https://github.com/FoundationAgents/ReCode)** `★ 572` · Unifies LLM agent planning and action through recursive code generation.
 - **[llm_multiagent_debate](https://github.com/composable-models/llm_multiagent_debate)** `★ 563` · ICML 2024 code for improving LLM factuality and reasoning through multiagent debate.
 - **[recursive_llm](https://github.com/andyk/recursive_llm)** `★ 244` · Implements recursion with English as the programming language and an LLM as the runtime.
 - **[aleph](https://github.com/Hmbown/aleph)** `★ 219` · Skill and MCP server that turn an agent into a recursive language model.
@@ -307,7 +307,7 @@ Front ends for agents, typed outputs and prompts you can optimize.
 - **[gorilla](https://github.com/ShishirPatil/gorilla)** `★ 13.1k` · Trains and evaluates LLMs for function calling and tool use.
 - **[baml](https://github.com/BoundaryML/baml)** `★ 9.7k` · Programming language for building agents and LLM functions with structured, typed outputs.
 - **[ToolBench](https://github.com/OpenBMB/ToolBench)** `★ 5.8k` · Open platform for training, serving and evaluating LLMs for tool learning.
-- **[json_repair](https://github.com/mangiucugna/json_repair)** `★ 5.2k` · Repairs malformed JSON from LLMs, APIs, logs and user input in Python.
+- **[json_repair](https://github.com/mangiucugna/json_repair)** `★ 5.1k` · Repairs malformed JSON from LLMs, APIs, logs and user input in Python.
 - **[Hermes-Function-Calling](https://github.com/NousResearch/Hermes-Function-Calling)** `★ 1.5k` · Function-calling and JSON-mode code for Nous Research's Hermes Pro models.
 
 ### Prompt programming and optimization
@@ -332,7 +332,7 @@ Deterministic workflows for the routine, agents for the thinking.
 
 ### Automation platforms
 
-- **[n8n](https://github.com/n8n-io/n8n)** `★ 213.8k` · **Top pick.** Workflow automation with native AI nodes, self-hostable.
+- **[n8n](https://github.com/n8n-io/n8n)** `★ 213.9k` · **Top pick.** Workflow automation with native AI nodes, self-hostable.
 - **[conductor](https://github.com/conductor-oss/conductor)** `★ 32.6k` · Event-driven agentic workflow engine with durable, resilient execution.
 - **[kestra](https://github.com/kestra-io/kestra)** `★ 30.5k` · Open-source control plane for workflows across data, infrastructure and business processes.
 - **[activepieces](https://github.com/activepieces/activepieces)** `★ 26k` · Open-source automation with MCP support.
@@ -345,16 +345,16 @@ Deterministic workflows for the routine, agents for the thinking.
 - **[patchwork](https://github.com/patched-codes/patchwork)** `★ 1.6k` · Framework for building LLM-driven agentic workflows that automate enterprise tasks.
 - **[awesome-workflow-automation](https://github.com/dariubs/awesome-workflow-automation)** `★ 1.3k` · Curated list of workflow automation software, engines and tools.
 - **[power-automate-docs](https://github.com/MicrosoftDocs/power-automate-docs)** `★ 382` · Source of Microsoft's Power Automate product documentation, published on Microsoft Learn.
-- **[examples](https://github.com/triggerdotdev/examples)** `★ 128` · Trigger.dev example projects to fork and run.
+- **[examples](https://github.com/triggerdotdev/examples)** `★ 129` · Trigger.dev example projects to fork and run.
 - **[docker](https://github.com/triggerdotdev/docker)** `★ 93` · Templates for self-hosting the Trigger.dev platform and running it locally in containers.
 - **[api-reference](https://github.com/triggerdotdev/api-reference)** `★ 9` · Job code samples for Trigger.dev that call external APIs through SDKs or fetch.
 
 ### Visual agent builders
 
-- **[dify](https://github.com/langgenius/dify)** `★ 162.8k` · **Top pick.** Build and run agentic workflows visually.
+- **[dify](https://github.com/langgenius/dify)** `★ 162.9k` · **Top pick.** Build and run agentic workflows visually.
 - **[langflow](https://github.com/langflow-ai/langflow)** `★ 157.2k` · **Top pick.** Visual builder for agents and RAG flows.
 - **[FastGPT](https://github.com/labring/FastGPT)** `★ 30.2k` · Knowledge-based platform built on LLMs with out-of-the-box capabilities for AI apps and agents.
-- **[coze-studio](https://github.com/coze-dev/coze-studio)** `★ 21.9k` · Visual AI agent development platform for building, debugging and deploying agents.
+- **[coze-studio](https://github.com/coze-dev/coze-studio)** `★ 21.8k` · Visual AI agent development platform for building, debugging and deploying agents.
 - **[botpress](https://github.com/botpress/botpress)** `★ 15k` · Open-source platform to build and deploy LLM-powered agents and chatbots.
 - **[bisheng](https://github.com/dataelement/bisheng)** `★ 12.6k` · Enterprise platform for building and hosting agents, workflows and RAG knowledge bases.
 - **[promptflow](https://github.com/microsoft/promptflow)** `★ 11.3k` · Tool suite for building LLM apps from prototyping and testing to deployment and monitoring.
@@ -362,7 +362,7 @@ Deterministic workflows for the routine, agents for the thinking.
 - **[pyspur](https://github.com/PySpur-Dev/pyspur)** `★ 5.8k` · Visual playground for building and iterating on agentic workflows.
 - **[databerry](https://github.com/gmpetrov/databerry)** `★ 3k` · No-code platform for building custom LLM agents.
 - **[LLMStack](https://github.com/trypromptly/LLMStack)** `★ 2.3k` · No-code multi-agent framework for building LLM agents, workflows and applications with your data.
-- **[nuwax](https://github.com/nuwax-ai/nuwax)** `★ 928` · Platform for building, publishing and running enterprise agents with knowledge bases.
+- **[nuwax](https://github.com/nuwax-ai/nuwax)** `★ 931` · Platform for building, publishing and running enterprise agents with knowledge bases.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -376,7 +376,7 @@ Agents that listen, speak and interrupt like people.
 
 - **[pipecat](https://github.com/pipecat-ai/pipecat)** `★ 17.7k` · **Top pick.** Open-source framework for voice agents, multimodal apps and realtime AI.
 - **[livekit/agents](https://github.com/livekit/agents)** `★ 15.6k` · **Top pick.** Framework for building realtime voice and video AI agents.
-- **[livekit](https://github.com/livekit/livekit)** `★ 22.6k` · Scalable Go WebRTC SFU that moves realtime audio, video and data between people and AI models.
+- **[livekit](https://github.com/livekit/livekit)** `★ 22.7k` · Scalable Go WebRTC SFU that moves realtime audio, video and data between people and AI models.
 - **[speech-to-speech](https://github.com/huggingface/speech-to-speech)** `★ 14k` · Pipeline for building voice agents with open-source models.
 - **[ten-framework](https://github.com/TEN-framework/ten-framework)** `★ 11.3k` · Open-source framework for conversational voice AI agents.
 - **[GetStream/Agents](https://github.com/GetStream/Agents)** `★ 8.2k` · Go backend and SDKs for building text, voice and video agents with memory and telephony.
@@ -394,8 +394,8 @@ Agents that listen, speak and interrupt like people.
 - **[realtime-phone-agents-course](https://github.com/neural-maze/realtime-phone-agents-course)** `★ 1.1k` · Course for building realtime voice agents with FastRTC, Superlinked vector search and Twilio.
 - **[Tel-Agent](https://github.com/Dpro-at/Tel-Agent)** `★ 1.1k` · Open-source AI phone assistant.
 - **[poc-realtime-ai-assistant](https://github.com/disler/poc-realtime-ai-assistant)** `★ 714` · Early versions of Ada, a personal AI assistant built on the OpenAI Realtime API.
-- **[gemini-live-api-examples](https://github.com/google-gemini/gemini-live-api-examples)** `★ 606` · Examples for building realtime voice and vision agents with Gemini Live.
-- **[agentring](https://github.com/mutonby/agentring)** `★ 592` · Connects AI agents to phone calls over VoIP, with voice AI and returned transcripts.
+- **[gemini-live-api-examples](https://github.com/google-gemini/gemini-live-api-examples)** `★ 607` · Examples for building realtime voice and vision agents with Gemini Live.
+- **[agentring](https://github.com/mutonby/agentring)** `★ 593` · Connects AI agents to phone calls over VoIP, with voice AI and returned transcripts.
 - **[aisearch-openai-rag-audio](https://github.com/Azure-Samples/aisearch-openai-rag-audio)** `★ 567` · Example VoiceRAG implementation for interactive voice AI experiences using RAG on Azure.
 - **[ai-telephony-demo](https://github.com/videosdk-community/ai-telephony-demo)** `★ 488` · Demo project for building AI agents that handle inbound and outbound phone calls.
 - **[speech-assistant-openai-realtime-api-node](https://github.com/twilio-samples/speech-assistant-openai-realtime-api-node)** `★ 363` · Node.js phone speech assistant that connects Twilio calls to the OpenAI Realtime API.
@@ -420,8 +420,8 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 - **[E2B](https://github.com/e2b-dev/E2B)** `★ 15.2k` · **Top pick.** Open-source infrastructure that runs AI-generated code in secure, isolated cloud sandboxes.
 - **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** `★ 23.2k` · Run Hermes, OpenClaw and friends inside a secured sandbox.
 - **[openshell](https://github.com/ai-openshell/openshell)** `★ 22.4k` · Safe, private runtime for autonomous AI agents.
-- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** `★ 18.3k` · Secure, extensible sandbox runtime for AI agents with Kubernetes support.
-- **[substrate](https://github.com/agent-substrate/substrate)** `★ 8.9k` · Zero-trust runtime that sandboxes and resumes very large numbers of agents on Kubernetes.
+- **[OpenSandbox](https://github.com/opensandbox-group/OpenSandbox)** `★ 18.4k` · Secure, extensible sandbox runtime for AI agents with Kubernetes support.
+- **[substrate](https://github.com/agent-substrate/substrate)** `★ 9k` · Zero-trust runtime that sandboxes and resumes very large numbers of agents on Kubernetes.
 - **[sandbox-runtime](https://github.com/anthropics/sandbox-runtime)** `★ 7.5k` · Restricts filesystem and network access of processes at the OS level, without containers.
 - **[nono](https://github.com/nolabs-ai/nono)** `★ 5.3k` · Zero-trust sandboxing for agent runtimes, with no setup.
 - **[agentos](https://github.com/rivet-dev/agentos)** `★ 5k` · Tiny, fast, Linux-compatible sandboxes for agents, powered by WebAssembly.
@@ -437,12 +437,12 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 - **[desktop](https://github.com/e2b-dev/desktop)** `★ 1.6k` · Sandbox with a graphical desktop environment that any LLM can control securely.
 - **[ai-jail](https://github.com/akitaonrails/ai-jail)** `★ 1.6k` · Multi-OS sandbox for running AI agents with tighter constraints.
 - **[vibe](https://github.com/lynaghk/vibe)** `★ 971` · Easy Linux virtual machine on macOS that sandboxes LLM agents.
-- **[quicksand](https://github.com/microsoft/quicksand)** `★ 449` · Python tool for quickly putting an AI agent inside a sandbox.
+- **[quicksand](https://github.com/microsoft/quicksand)** `★ 450` · Python tool for quickly putting an AI agent inside a sandbox.
 - **[agent-sandbox-skill](https://github.com/disler/agent-sandbox-skill)** `★ 396` · Agent skill for managing isolated execution environments.
 
 ### Guardrails, approvals and secrets
 
-- **[SkillSpector](https://github.com/NVIDIA/SkillSpector)** `★ 29.4k` · Scans agent skills for vulnerabilities, malicious patterns and prompt injection.
+- **[SkillSpector](https://github.com/NVIDIA/SkillSpector)** `★ 29.5k` · Scans agent skills for vulnerabilities, malicious patterns and prompt injection.
 - **[presidio](https://github.com/data-privacy-stack/presidio)** `★ 12.3k` · Library that detects and anonymizes PII in text, images and structured data.
 - **[guardrails-ai/guardrails](https://github.com/guardrails-ai/guardrails)** `★ 7.7k` · Python framework for adding guardrails to large language model applications.
 - **[NVIDIA-NeMo/Guardrails](https://github.com/NVIDIA-NeMo/Guardrails)** `★ 7.7k` · Toolkit for adding programmable guardrails to LLM-based conversational systems.
@@ -459,10 +459,10 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 - **[pipelock](https://github.com/pipelab-org/pipelock)** `★ 1.1k` · Agent firewall for MCP and egress that scans HTTP, MCP, A2A and WebSocket traffic.
 - **[medusa](https://github.com/Pantheon-Security/medusa)** `★ 1k` · AI-first security scanner that also vets Claude Code hooks, permissions and skills.
 - **[shellfirm](https://github.com/kaplanelad/shellfirm)** `★ 956` · Safety guardrails that check risky terminal commands from AI coding agents and humans.
-- **[link-cli](https://github.com/stripe/link-cli)** `★ 939` · Gives agents spending access through Stripe with per-purchase approval and hidden credentials.
-- **[hoop](https://github.com/hoophq/hoop)** `★ 879` · Runtime enforcement that masks sensitive data and blocks destructive commands from AI agents.
+- **[link-cli](https://github.com/stripe/link-cli)** `★ 943` · Gives agents spending access through Stripe with per-purchase approval and hidden credentials.
+- **[hoop](https://github.com/hoophq/hoop)** `★ 883` · Runtime enforcement that masks sensitive data and blocks destructive commands from AI agents.
 - **[MCP-Security-Checklist](https://github.com/slowmist/MCP-Security-Checklist)** `★ 836` · Security checklist for MCP-based AI tools and LLM plugin ecosystems.
-- **[agent-safe-pipeline](https://github.com/decionis/agent-safe-pipeline)** `★ 651` · Execution-authority gateway that intercepts consequential HTTP actions from AI agents and APIs.
+- **[agent-safe-pipeline](https://github.com/decionis/agent-safe-pipeline)** `★ 650` · Execution-authority gateway that intercepts consequential HTTP actions from AI agents and APIs.
 - **[claude-code-damage-control](https://github.com/disler/claude-code-damage-control)** `★ 480` · Safety hooks for Claude Code that guard against damaging agent actions.
 - **[agentseal](https://github.com/getagentseal/agentseal)** `★ 390` · Scans your machine for dangerous skills and MCP configs and watches for supply chain attacks.
 - **[agent-control](https://github.com/agentcontrol/agent-control)** `★ 345` · Central control plane that governs runtime agent behavior with configurable guardrails.
@@ -481,12 +481,12 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 - **[ragas](https://github.com/vibrantlabsai/ragas)** `★ 16.6k` · Toolkit for evaluating LLM applications.
 - **[arc-task-gen](https://github.com/pathwaycom/arc-task-gen)** `★ 10.8k` · Generates original ARC-AGI-1-style tasks matched to the distribution of the public eval set.
 - **[ClawWork](https://github.com/HKUDS/ClawWork)** `★ 8.6k` · Economic benchmark where agents pay for tokens and earn wage-priced income on 220 GDPVal tasks.
-- **[harbor](https://github.com/harbor-framework/harbor)** `★ 7.9k` · Framework for evaluating and improving agents with evals and RL environments.
+- **[harbor](https://github.com/harbor-framework/harbor)** `★ 8k` · Framework for evaluating and improving agents with evals and RL environments.
 - **[opencompass](https://github.com/open-compass/opencompass)** `★ 7.7k` · LLM evaluation platform supporting models from OpenAI, Anthropic, Gemini, Qwen, GLM and more.
 - **[SWE-bench](https://github.com/SWE-bench/SWE-bench)** `★ 6.3k` · Benchmark of real GitHub issues that tests whether language models can resolve them.
 - **[giskard-oss](https://github.com/Giskard-AI/giskard-oss)** `★ 6k` · Open-source library for testing and evaluating LLM agents, including security and bias checks.
 - **[Kiln](https://github.com/Kiln-AI/Kiln)** `★ 5.3k` · Toolkit to build, evaluate and optimize AI systems with evals, RAG, agents and fine-tuning.
-- **[AgentBench](https://github.com/THUDM/AgentBench)** `★ 3.8k` · Benchmark for evaluating LLMs as agents (ICLR 2024).
+- **[AgentBench](https://github.com/THUDM/AgentBench)** `★ 3.9k` · Benchmark for evaluating LLMs as agents (ICLR 2024).
 - **[evalscope](https://github.com/modelscope/evalscope)** `★ 3.8k` · Framework for evaluating and benchmarking LLMs, VLMs and AIGC models.
 - **[trulens](https://github.com/truera/trulens)** `★ 3.7k` · Evaluation and tracking for LLM experiments and AI agents.
 - **[OSWorld](https://github.com/xlang-ai/OSWorld)** `★ 3.3k` · Benchmark for multimodal agents on open-ended tasks in real computer environments.
@@ -501,14 +501,14 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 - **[yet-another-applied-llm-benchmark](https://github.com/carlini/yet-another-applied-llm-benchmark)** `★ 1.1k` · Benchmark of practical questions the author previously asked language models to solve.
 - **[judgeval](https://github.com/JudgmentLabs/judgeval)** `★ 1.1k` · Evals and environment data for improving and monitoring agents.
 - **[awesome-evals](https://github.com/benchflow-ai/awesome-evals)** `★ 1.1k` · Curated resources for building and evaluating AI agents: papers, blogs, talks, tools and benchmarks.
-- **[api-relay-audit](https://github.com/toby-bridges/api-relay-audit)** `★ 941` · Local audit of AI API relays and LLM proxies for prompt injection and model substitution.
+- **[api-relay-audit](https://github.com/toby-bridges/api-relay-audit)** `★ 942` · Local audit of AI API relays and LLM proxies for prompt injection and model substitution.
 - **[WindowsAgentArena](https://github.com/microsoft/WindowsAgentArena)** `★ 930` · Scalable Windows platform for benchmarking multimodal computer-use agents.
 - **[mobilegym](https://github.com/Purewhiter/mobilegym)** `★ 883` · Browser-hosted Android simulator for benchmarking and online RL of mobile GUI agents.
 - **[SWE-bench_Pro-os](https://github.com/scaleapi/SWE-bench_Pro-os)** `★ 581` · Benchmark that tests AI agents on long-horizon software engineering tasks.
 - **[gbrain-evals](https://github.com/garrytan/gbrain-evals)** `★ 520` · Public test suite for the gbrain agent memory system, with data, scoring code and results.
 - **[benchy](https://github.com/disler/benchy)** `★ 468` · Live benchmark tool comparing LLM performance, price and speed side by side for specific tasks.
-- **[anthropics/evals](https://github.com/anthropics/evals)** `★ 455` · Model-written datasets for testing persona, sycophancy and risk behavior in language models.
-- **[OSWorld-V2](https://github.com/xlang-ai/OSWorld-V2)** `★ 452` · Benchmark for evaluating computer-use agents on long-horizon real-world desktop tasks.
+- **[anthropics/evals](https://github.com/anthropics/evals)** `★ 456` · Model-written datasets for testing persona, sycophancy and risk behavior in language models.
+- **[OSWorld-V2](https://github.com/xlang-ai/OSWorld-V2)** `★ 454` · Benchmark for evaluating computer-use agents on long-horizon real-world desktop tasks.
 - **[DreamLayer-Eval](https://github.com/TheDesignFounder/DreamLayer-Eval)** `★ 411` · Open-source benchmarking for image and video diffusion models: prompts, seeds and metrics.
 - **[physics-IQ-benchmark](https://github.com/google-deepmind/physics-IQ-benchmark)** `★ 401` · Benchmark that tests how well generative video models understand physics.
 - **[MobileWorld](https://github.com/Tongyi-MAI/MobileWorld)** `★ 309` · Benchmark scoring autonomous mobile agents in interactive, MCP-augmented app environments.
@@ -534,7 +534,7 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 - **[opik](https://github.com/comet-ml/opik)** `★ 23.6k` · Tracing, evaluation and monitoring platform for LLM apps, RAG and agent workflows.
 - **[RagaAI-Catalyst](https://github.com/raga-ai-hub/RagaAI-Catalyst)** `★ 16.2k` · Python SDK for observing, monitoring and evaluating agents and LLM apps.
 - **[phoenix](https://github.com/Arize-ai/phoenix)** `★ 12.6k` · Open-source LLM tracing, observability and evaluation platform.
-- **[failproofai](https://github.com/FailproofAI/failproofai)** `★ 10.5k` · Observability and policy enforcement for AI agent harnesses that captures every run.
+- **[failproofai](https://github.com/FailproofAI/failproofai)** `★ 10.6k` · Observability and policy enforcement for AI agent harnesses that captures every run.
 - **[openllmetry](https://github.com/traceloop/openllmetry)** `★ 7.6k` · OpenTelemetry-based observability for GenAI and LLM applications.
 - **[helicone](https://github.com/Helicone/helicone)** `★ 6.3k` · Open-source LLM observability platform for logging, monitoring and evaluating model calls.
 - **[agentops](https://github.com/AgentOps-AI/agentops)** `★ 6k` · Python SDK for monitoring AI agents, tracking LLM cost and benchmarking runs.
@@ -542,13 +542,13 @@ Autonomy needs a kill switch, a sandbox and a scoreboard.
 - **[langwatch](https://github.com/langwatch/langwatch)** `★ 5.1k` · Traces, evaluates and governs LLM agent runs for AI platform teams.
 - **[latitude-llm](https://github.com/latitude-dev/latitude-llm)** `★ 4.8k` · Traces AI agent runs, flags failures and checks fixes against real traces.
 - **[lmnr](https://github.com/lmnr-ai/lmnr)** `★ 3.6k` · Open-source observability platform for tracing, evaluating and monitoring AI agents.
-- **[openlit](https://github.com/openlit/openlit)** `★ 3.1k` · Open-source platform to trace, evaluate, guard and improve LLM and agent runs.
+- **[openlit](https://github.com/openlit/openlit)** `★ 3.2k` · Open-source platform to trace, evaluate, guard and improve LLM and agent runs.
 - **[future-agi](https://github.com/future-agi/future-agi)** `★ 2.4k` · Open-source platform for evaluating, tracing and improving LLM and agent applications.
 - **[llm-space](https://github.com/deer-flow/llm-space)** `★ 2.2k` · Desktop app to inspect, replay and evaluate agent harness runs during local prototyping.
 - **[Tracekit](https://github.com/Cygnux-Labs/Tracekit)** `★ 1k` · Tamper-evident audit tracing and policy gates for AI agent runs.
-- **[overmind](https://github.com/overmind-core/overmind)** `★ 811` · Platform for continuously improving AI agents with evals and fine-tuning.
+- **[overmind](https://github.com/overmind-core/overmind)** `★ 810` · Platform for continuously improving AI agents with evals and fine-tuning.
 - **[prompt-layer-library](https://github.com/MagnivOrg/prompt-layer-library)** `★ 792` · Logs prompts and OpenAI API requests so you can track, debug and replay them.
-- **[langfuse-docs](https://github.com/langfuse/langfuse-docs)** `★ 264` · Documentation site for the Langfuse LLM observability and evaluation platform.
+- **[langfuse-docs](https://github.com/langfuse/langfuse-docs)** `★ 265` · Documentation site for the Langfuse LLM observability and evaluation platform.
 
 <sub><a href="#contents">back to contents</a></sub>
 
@@ -560,10 +560,10 @@ Courses, patterns and maps of the field.
 
 ### Agent courses and tutorials
 
-- **[ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)** `★ 82.8k` · **Top pick.** 18-lesson course on getting started with building AI agents.
-- **[hello-agents](https://github.com/datawhalechina/hello-agents)** `★ 89.7k` · Tutorial on the principles and practice of building agents from scratch.
+- **[ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners)** `★ 82.9k` · **Top pick.** 18-lesson course on getting started with building AI agents.
+- **[hello-agents](https://github.com/datawhalechina/hello-agents)** `★ 89.8k` · Tutorial on the principles and practice of building agents from scratch.
 - **[learn-claude-code](https://github.com/shareAI-lab/learn-claude-code)** `★ 81.6k` · Teaches agent harness design by building a minimal Claude Code-style agent from scratch.
-- **[agents-course](https://github.com/huggingface/agents-course)** `★ 36.2k` · Hugging Face course on building AI agents.
+- **[agents-course](https://github.com/huggingface/agents-course)** `★ 36.3k` · Hugging Face course on building AI agents.
 - **[GenAI_Agents](https://github.com/NirDiamant/GenAI_Agents)** `★ 25.3k` · 50+ tutorials on generative AI agent techniques, from basic chatbots to multi-agent systems.
 - **[llm-cookbook](https://github.com/datawhalechina/llm-cookbook)** `★ 25k` · Beginner LLM tutorial for developers, a Chinese edition of Andrew Ng's LLM courses.
 - **[agents-towards-production](https://github.com/NirDiamant/agents-towards-production)** `★ 22.1k` · Code-first tutorials for taking GenAI agents from prototype to enterprise deployment.
@@ -578,11 +578,11 @@ Courses, patterns and maps of the field.
 - **[LearnPrompt](https://github.com/LearnPrompt/LearnPrompt)** `★ 2.8k` · Free open-source AIGC course on coding agents, prompt engineering and image and video tools.
 - **[AI-Engineering.academy](https://github.com/adithya-s-k/AI-Engineering.academy)** `★ 2.4k` · Applied AI course covering LLMs, fine-tuning and inference, one concept at a time.
 - **[openai-quickstart](https://github.com/DjangoPeng/openai-quickstart)** `★ 1.8k` · Guide to understanding and implementing large language models with hands-on LangChain examples.
-- **[innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples)** `★ 1.6k` · Collection of Python example agents built with uAgents, MCP, A2A, LangChain and CrewAI.
+- **[innovation-lab-examples](https://github.com/fetchai/innovation-lab-examples)** `★ 1.7k` · Collection of Python example agents built with uAgents, MCP, A2A, LangChain and CrewAI.
 - **[sc-agent-skills-files](https://github.com/https-deeplearning-ai/sc-agent-skills-files)** `★ 1.5k` · Notes, prompts and code for the DeepLearning.AI short course Agent Skills with Anthropic.
 - **[LangChain-OpenTutorial](https://github.com/LangChain-OpenTutorial/LangChain-OpenTutorial)** `★ 1.1k` · Open tutorial notebooks for LangChain and LangGraph.
 - **[crewai-experiments](https://github.com/majacinka/crewai-experiments)** `★ 1k` · Experiments that run CrewAI agent teams on local and API-hosted models.
-- **[ai-engineer-notebooks](https://github.com/calmrocks/ai-engineer-notebooks)** `★ 783` · Framework-free Colab notebooks covering model APIs, agents and evals for AI engineers.
+- **[ai-engineer-notebooks](https://github.com/calmrocks/ai-engineer-notebooks)** `★ 784` · Framework-free Colab notebooks covering model APIs, agents and evals for AI engineers.
 - **[100x-LLM](https://github.com/Siddhant-Goswami/100x-LLM)** `★ 610` · Code snippets and examples from the 100x Applied AI cohort lectures.
 - **[Multi-AI-Agent-Systems-with-crewAI](https://github.com/ksm26/Multi-AI-Agent-Systems-with-crewAI)** `★ 171` · Course notebooks on designing multi-agent systems that automate business processes with crewAI.
 - **[ai-agent-langchain-langgraph-convex-clerk-ibm-wxtools-nextjs15](https://github.com/sonnysangha/ai-agent-langchain-langgraph-convex-clerk-ibm-wxtools-nextjs15)** `★ 152` · Next.js 15 AI agent app with Claude 3.5, prompt caching and tool orchestration via IBM wxflows.
@@ -601,7 +601,7 @@ Courses, patterns and maps of the field.
 - **[awesome-ai-architect](https://github.com/Alexey-Popov/awesome-ai-architect)** `★ 255` · Plain-language guides that blend AI engineering with solution architecture.
 - **[Everything-about-LLMs](https://github.com/tianlinxu312/Everything-about-LLMs)** `★ 196` · Work-in-progress notes on the key pieces of current LLM development.
 - **[LLMSecurityGuide](https://github.com/requie/LLMSecurityGuide)** `★ 166` · Reference for securing LLMs, from the OWASP GenAI Top 10 to prompt injection defenses.
-- **[llm-optimization-handbook](https://github.com/TensorTonic/llm-optimization-handbook)** `★ 105` · Handbook on LLM inference, quantization, KV cache and GPU serving, with hands-on problems.
+- **[llm-optimization-handbook](https://github.com/TensorTonic/llm-optimization-handbook)** `★ 106` · Handbook on LLM inference, quantization, KV cache and GPU serving, with hands-on problems.
 - **[building-effective-agents-with-pydantic-ai](https://github.com/intellectronica/building-effective-agents-with-pydantic-ai)** `★ 102` · Code examples of the Building Effective Agents patterns, ported to Pydantic AI.
 - **[linear-agents](https://github.com/davidondrej/linear-agents)** `★ 85` · Four example scripts comparing parallel and sequential sub-agents for breaking down tasks.
 - **[llm-system-patterns](https://github.com/SaqlainXoas/llm-system-patterns)** `★ 47` · Docs-first guide to LLM system design: hybrid search, embeddings, reranking and LLM-as-judge.
@@ -623,7 +623,7 @@ Courses, patterns and maps of the field.
 
 ### AI landscape lists
 
-- **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** `★ 147.6k` · **Top pick.** Free and open-source collection of 100+ AI agents, agent skills and RAG apps.
+- **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** `★ 147.7k` · **Top pick.** Free and open-source collection of 100+ AI agents, agent skills and RAG apps.
 - **[500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects)** `★ 41.3k` · Curated collection of AI agent use cases across industries.
 - **[awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents)** `★ 31.3k` · Curated list of autonomous AI agents.
 - **[awesome-ai-apps](https://github.com/Arindam200/awesome-ai-apps)** `★ 17.3k` · Collection of projects showcasing RAG, agents, workflows and other AI use cases.
@@ -639,8 +639,7 @@ Courses, patterns and maps of the field.
 - **[awesome-gpt4](https://github.com/radi-cho/awesome-gpt4)** `★ 2.2k` · Curated list of prompts, tools and resources for GPT-4.
 - **[awesome-ai-agents-2026](https://github.com/caramaschiHG/awesome-ai-agents-2026)** `★ 2.1k` · List of AI agents, frameworks and tools in 2026 with 300+ resources in 20+ categories.
 - **[OpenMindClub/awesome-chatgpt](https://github.com/OpenMindClub/awesome-chatgpt)** `★ 2k` · Awesome list of ChatGPT apps, tools and resources.
-- **[awesome-agent-apis](https://github.com/Anil-matcha/awesome-agent-apis)** `★ 1.1k` · Catalog of API tools agents can call, including 660+ generative-media models via muapi.
-- **[awesome-generative-ai-apps](https://github.com/Anil-matcha/awesome-generative-ai-apps)** `★ 887` · 50+ open-source generative AI apps you can clone and deploy, from image to video tools.
+- **[awesome-generative-ai-apps](https://github.com/Anil-matcha/awesome-generative-ai-apps)** `★ 892` · 50+ open-source generative AI apps you can clone and deploy, from image to video tools.
 - **[Awesome-AGI](https://github.com/EmbraceAGI/Awesome-AGI)** `★ 584` · Curated list of AGI frameworks, software and resources.
 - **[everything-ai-ml](https://github.com/viveknaskar/everything-ai-ml)** `★ 525` · Curated learning resources on generative AI, ML, agentic AI, LLMs, RAG and fine-tuning.
 - **[awesome-ai-tools](https://github.com/AI-Tools-Inc/awesome-ai-tools)** `★ 50` · Curated list of AI tools for automating workflows.
@@ -649,16 +648,16 @@ Courses, patterns and maps of the field.
 
 ## The Wellux awesome family
 
-Every list comes from the same 7,515 starred repos, sorted by the job they do. Each repo has exactly one home.
+Every list comes from the same 7,516 starred repos, sorted by the job they do. Each repo has exactly one home.
 
 | List | What is inside | Repos |
 |:---|:---|---:|
 | **[awesome-agent-os](https://github.com/Wellux/awesome-agent-os)** | Personal agents and the ecosystems around them: OpenClaw, Hermes, DeepSeek Harness, cockpits, company OS and devices. | 492 |
-| **[awesome-coding-agents](https://github.com/Wellux/awesome-coding-agents)** | Claude Code, Codex, OpenCode, Pi and Herdr with setups, parallel sessions, loops, code context, usage and guides. | 544 |
+| **[awesome-coding-agents](https://github.com/Wellux/awesome-coding-agents)** | Claude Code, Codex, OpenCode, Pi and Herdr with setups, parallel sessions, loops, code context, usage and guides. | 545 |
 | **[awesome-agent-skills](https://github.com/Wellux/awesome-agent-skills)** | Skill libraries, SKILL.md tooling, subagents, rules files, prompts and system prompts. | 245 |
 | **[awesome-mcp-connectors](https://github.com/Wellux/awesome-mcp-connectors)** | MCP servers, gateways, connectors, agent CLIs, browser and computer use and web data that give agents hands. | 276 |
 | **[awesome-agent-memory](https://github.com/Wellux/awesome-agent-memory)** | Memory layers, RAG, vector search, document parsing, second brains and research agents, so agents stop forgetting. | 318 |
-| **awesome-agent-engineering** (you are here) | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 432 |
+| **awesome-agent-engineering** (you are here) | Frameworks, multi-agent systems, workflows, voice agents, guardrails, evals and the courses to build them. | 431 |
 | **[awesome-ai-models](https://github.com/Wellux/awesome-ai-models)** | Run, route, train and study AI models: local inference, gateways, open models, decision models, vision and robotics. | 634 |
 | **[awesome-ai-creator-stack](https://github.com/Wellux/awesome-ai-creator-stack)** | Open-source AI tools and agent skills for creators: voice, video, motion, images, 3D, design, slides and writing. | 476 |
 | **[awesome-ai-at-work](https://github.com/Wellux/awesome-ai-at-work)** | AI agents, apps and skills for real work: research, finance, marketing, sales, office, data, careers and industries. | 241 |
@@ -673,7 +672,7 @@ Every list comes from the same 7,515 starred repos, sorted by the job they do. E
 4. Inside a section: top picks first, then by stars.
 5. The AI OS Rating per section says how much that category matters when you build a personal AI operating system: 5 core, 4 strong, 3 useful, 2 niche, 1 elsewhere. It rates the category, not single repos.
 
-Star counts as of 2026-12-11. 17 archived repos are left out.
+Star counts as of 2026-12-12. 17 archived repos are left out.
 
 ## Contribute
 
